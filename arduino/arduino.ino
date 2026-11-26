@@ -614,32 +614,32 @@ void executeMotorAction(String dir, int speed, unsigned long durationMs)
     moveBackward(speed);
     bleLog("MOTOR: REV (Spd=" + String(speed) + ", Time=" + String(durationMs) + "ms)");
   }
-  else if (dir == "STRAFE_L" || dir == "LEFT" || dir == "W")
+  else if (dir == "STRAFE_R" || dir == "RIGHT" || dir == "E")
   {
     strafeLeft(speed);
     bleLog("MOTOR: STRAFE_L (Spd=" + String(speed) + ", Time=" + String(durationMs) + "ms)");
   }
-  else if (dir == "STRAFE_R" || dir == "RIGHT" || dir == "E")
+  else if (dir == "STRAFE_L" || dir == "LEFT" || dir == "W")
   {
     strafeRight(speed);
     bleLog("MOTOR: STRAFE_R (Spd=" + String(speed) + ", Time=" + String(durationMs) + "ms)");
   }
-  else if (dir == "DIAG_FL" || dir == "FWD_L" || dir == "FORWARD-LEFT" || dir == "NW")
+  else if (dir == "DIAG_FR" || dir == "FWD_R" || dir == "FORWARD-RIGHT" || dir == "NE")
   {
     moveForwardLeft(speed);
     bleLog("MOTOR: DIAG_FL (Spd=" + String(speed) + ", Time=" + String(durationMs) + "ms)");
   }
-  else if (dir == "DIAG_FR" || dir == "FWD_R" || dir == "FORWARD-RIGHT" || dir == "NE")
+  else if (dir == "DIAG_FL" || dir == "FWD_L" || dir == "FORWARD-LEFT" || dir == "NW")
   {
     moveForwardRight(speed);
     bleLog("MOTOR: DIAG_FR (Spd=" + String(speed) + ", Time=" + String(durationMs) + "ms)");
   }
-  else if (dir == "DIAG_BL" || dir == "BWD_L" || dir == "BACKWARD-LEFT" || dir == "SW")
+  else if (dir == "DIAG_BR" || dir == "BWD_R" || dir == "BACKWARD-RIGHT" || dir == "SE")
   {
     moveBackwardLeft(speed);
     bleLog("MOTOR: DIAG_BL (Spd=" + String(speed) + ", Time=" + String(durationMs) + "ms)");
   }
-  else if (dir == "DIAG_BR" || dir == "BWD_R" || dir == "BACKWARD-RIGHT" || dir == "SE")
+  else if (dir == "DIAG_BL" || dir == "BWD_L" || dir == "BACKWARD-LEFT" || dir == "SW")
   {
     moveBackwardRight(speed);
     bleLog("MOTOR: DIAG_BR (Spd=" + String(speed) + ", Time=" + String(durationMs) + "ms)");
